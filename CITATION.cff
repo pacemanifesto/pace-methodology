@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite the PACE Manifesto, please use the preferred citation below."
+title: "PACE Methodology"
+authors:
+  - family-names: Bhilvare
+    given-names: Aniruddh
+    orcid: "https://orcid.org/0009-0006-2527-8940"
+repository-code: "https://github.com/pacemanifesto/pace-methodology"
+preferred-citation:
+  type: report
+  title: "The PACE Manifesto and Its Twelve Foundational Principles"
+  authors:
+    - family-names: Bhilvare
+      given-names: Aniruddh
+      orcid: "https://orcid.org/0009-0006-2527-8940"
+  year: 2026
+  date-published: "2026-12-19"
+  version: "1.0"
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25413252"
+  url: "https://zenodo.org/records/25413252"
