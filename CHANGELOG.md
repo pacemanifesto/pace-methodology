@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased · Draft for review
+
+- Organised work around Purpose, Goal and Intent, with 16 Intent Types and one Intent template that includes Agent Scope.
+- Added guidance for scope changes, defects, incidents and outcome acceptance.
+- Updated the guides, examples and diagrams for weekly team reviews and automatic production deployment after verification, readiness and approvals.
+- Added a simple lifecycle loop for the README and a detailed lifecycle for the guide. Updated the diagrams with role labels, safety callouts and the failed-check path back to Build.
+
 ## [1.0] — 2026-12-19
 
 - Published the PACE Manifesto, its six core values, and the twelve foundational principles.
